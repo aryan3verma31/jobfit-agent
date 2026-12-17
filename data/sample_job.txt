@@ -1,0 +1,23 @@
+AI/ML Intern (Remote) - Junior
+
+About the role
+We are a small applied-AI team building internal tools on top of large language
+models. You will work with our engineers on retrieval and agent workflows.
+
+What you will do
+- Build Python services that call LLM APIs and handle their output.
+- Work on retrieval augmented generation (RAG) pipelines: chunking, embeddings,
+  and evaluation.
+- Write SQL queries against our product database.
+- Package small tools with Streamlit or Gradio for the team to use.
+
+What we are looking for
+- Strong Python.
+- Some experience with machine learning and NLP.
+- Familiarity with LangChain or a similar framework.
+- Comfortable with Git and pull requests.
+- Bonus: Docker, cloud deployment, pandas.
+
+What we offer
+- Stipend 20,000 per month.
+- Remote, 6 months, possible full-time conversion.
